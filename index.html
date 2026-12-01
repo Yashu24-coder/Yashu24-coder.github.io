@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kavali Yashwanth Royal — Data Engineer</title>
-<meta name="description" content="Data engineer in Bangalore. Batch ELT on AWS, Kafka streaming with Spark, and dbt analytics engineering. Four projects, each with tests and a runnable pipeline.">
+<meta name="description" content="Aspiring data engineer building tested batch ELT, Kafka and Spark streaming, and dbt analytics projects with AWS and modern data tools.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -615,7 +615,7 @@
         GitHub
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
       </a>
-      <a class="btn" href="https://www.linkedin.com/in/yashwanth-royal-kavali-226378259" target="_blank" rel="noopener">
+      <a class="btn" href="https://www.linkedin.com/in/kavali-yashwanth-royal-226378259" target="_blank" rel="noopener">
         LinkedIn
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
       </a>
@@ -630,16 +630,16 @@
 
     <div class="kpi-row">
       <div class="kpi" style="--i: 0">
-        <div class="kpi__value">4</div>
-        <div class="kpi__label">Pipelines shipped</div>
+        <div class="kpi__value">3</div>
+        <div class="kpi__label">Featured projects</div>
       </div>
       <div class="kpi" style="--i: 1">
-        <div class="kpi__value">75</div>
-        <div class="kpi__label">Automated tests</div>
+        <div class="kpi__value">70</div>
+        <div class="kpi__label">Documented tests</div>
       </div>
       <div class="kpi" style="--i: 2">
-        <div class="kpi__value">4/4</div>
-        <div class="kpi__label">CI pipelines green</div>
+        <div class="kpi__value">3</div>
+        <div class="kpi__label">CI workflows</div>
       </div>
       <div class="kpi" style="--i: 3">
         <div class="kpi__value">12</div>
@@ -647,8 +647,7 @@
       </div>
     </div>
     <p class="kpi-caption">
-      Test count is current as of the last run on each repository: 23 + 27 + 20 + 5.
-      CI status below is live, not a screenshot — each badge links to that repo's Actions page.
+      Test counts reflect the suites documented in the three featured repositories (23 + 20 + 27). CI badges link to each repository's GitHub Actions workflow; check the workflow page for the latest run status.
     </p>
   </div>
 </header>
@@ -658,20 +657,13 @@
 <section id="work">
   <div class="wrap">
     <p class="label">Selected work</p>
-    <h2>Four pipelines, each runnable from a clone</h2>
+    <h2>Three projects built around reliable data</h2>
     <p class="lede">
-      Three of the four run offline from a clean clone in under a minute — I ran each one to
-      produce the numbers below. The fourth needs a public dataset download, and an AWS account
-      for its cloud path. Every project carries its own test suite and states in its README
-      exactly what it does not do.
+      Each project includes a documented architecture, a reproducible local development path, tests, and CI. The AWS platform also includes Terraform for its cloud infrastructure. Read each repository README for prerequisites, commands, and cloud-account requirements.
     </p>
 
     <p class="note">
-      <strong>About the numbers:</strong> the datasets behind every figure on this page are
-      synthetic or public sample data, generated to reproduce the defects real exports have.
-      The pipelines, the tests, the CI and the infrastructure are real and reproducible —
-      the revenue is not a real company's. Each README says which parts run in CI and which
-      need Docker or an AWS account.
+      <strong>About the numbers:</strong> figures shown in these projects come from synthetic or public sample datasets and are for demonstration, not production customer reporting. Project READMEs describe the data sources, assumptions, test coverage, and which steps require Docker or an AWS account.
     </p>
 
     <article class="project--hero">
@@ -794,39 +786,6 @@
         </div>
       </article>
 
-      <article class="project" style="--i: 2">
-        <div class="project__body" style="padding-top: 28px">
-          <p class="project__kicker">Lakehouse</p>
-          <h3>NYC taxi on S3</h3>
-          <p>
-            A bronze / silver / gold lakehouse over the public NYC TLC trip records: Glue
-            transformations, Athena analysis, and Terraform for every bucket and job. The
-            project where the AWS patterns started.
-          </p>
-          <div class="stats">
-            <span class="stat">5 tests</span>
-            <span class="stat">Terraform</span>
-            <span class="stat">Athena SQL</span>
-          </div>
-          <div class="tags">
-            <span class="tag">AWS</span>
-            <span class="tag">Glue</span>
-            <span class="tag">Athena</span>
-            <span class="tag">Parquet</span>
-            <span class="tag">pandas</span>
-          </div>
-          <div class="meta">
-            <a href="https://github.com/Yashu24-coder/aws-nyc-taxi-data-engineering/actions/workflows/ci.yml" target="_blank" rel="noopener">
-              <img src="https://img.shields.io/github/actions/workflow/status/Yashu24-coder/aws-nyc-taxi-data-engineering/ci.yml?branch=main&label=CI" alt="Live CI status for the NYC taxi lakehouse" height="18" loading="lazy">
-            </a>
-            <a href="https://github.com/Yashu24-coder/aws-nyc-taxi-data-engineering/tree/main/tests" target="_blank" rel="noopener">5 tests</a>
-            <span class="sep">·</span>
-            <a href="https://github.com/Yashu24-coder/aws-nyc-taxi-data-engineering/blob/main/docs/architecture.md" target="_blank" rel="noopener">Architecture</a>
-            <span class="sep">·</span>
-            <a href="https://github.com/Yashu24-coder/aws-nyc-taxi-data-engineering#readme" target="_blank" rel="noopener">Run it</a>
-          </div>
-        </div>
-      </article>
     </div>
   </div>
 </section>
@@ -836,8 +795,7 @@
     <p class="label">Stack</p>
     <h2>What I actually work in</h2>
     <p class="lede">
-      Only what the four repositories above can back up. Nothing listed here is something I have
-      read about but never shipped.
+      The tools below are represented in the three featured project repositories and their documented workflows.
     </p>
 
     <div class="skills">
@@ -887,8 +845,8 @@
 
     <div class="edu">
       <div>
-        <h3 class="edu__school">Sri Venkateshwara College of Engineering and Technology</h3>
-        <p class="edu__degree">Bachelor of Technology — Computer Science (Artificial Intelligence &amp; Machine Learning)</p>
+        <h3 class="edu__school">Sri Venkateswara College of Engineering and Technology</h3>
+        <p class="edu__degree">Bachelor of Technology — Computer Science and Engineering</p>
         <p class="edu__meta">Graduated 2025</p>
       </div>
       <div class="edu__grade">
@@ -904,7 +862,7 @@
     <p class="label">Contact</p>
     <h2 class="contact__big">Hiring for a data engineering role?</h2>
     <p class="lede">
-      I am looking for a first data engineering role in Bangalore, or remote. The fastest way to
+      I am looking for an entry-level data engineering role in Bengaluru, Hyderabad, or remote. The fastest way to
       judge whether I can do the work is to run one pipeline yourself. For the flagship:
       <code>git clone https://github.com/Yashu24-coder/aws-retail-data-platform &amp;&amp; cd aws-retail-data-platform &amp;&amp; make run</code>
       — about ten seconds, no AWS account, no Docker. The
