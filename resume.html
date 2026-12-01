@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume — Kavali Yashwanth Royal</title>
+<meta name="description" content="Resume of Kavali Yashwanth Royal, Data Engineer focused on AWS data platforms, Python, SQL, PySpark, streaming and dimensional modeling.">
+<style>
+:root{--ink:#172435;--muted:#586779;--line:#dce3e9;--blue:#214b75;--paper:#fff;--bg:#eef2f5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Arial,Helvetica,sans-serif}
+.toolbar{max-width:900px;margin:22px auto 12px;display:flex;justify-content:flex-end;gap:10px;padding:0 24px}
+button,a.btn{border:1px solid var(--blue);border-radius:6px;padding:10px 15px;background:var(--blue);color:white;text-decoration:none;font-size:13px;cursor:pointer}
+main{max-width:900px;margin:0 auto 36px;background:var(--paper);padding:48px 56px;box-shadow:0 12px 36px #1b2d4017}
+h1{font-size:29px;letter-spacing:.4px;margin:0 0 3px;color:#132c46}
+.role{font-weight:700;color:var(--blue);margin:0 0 8px}
+.contact{font-size:12.5px;color:var(--muted);border-bottom:2px solid var(--blue);padding-bottom:15px}
+section{margin-top:22px}h2{font-size:15px;text-transform:uppercase;letter-spacing:1.2px;color:var(--blue);border-bottom:1px solid var(--line);padding-bottom:6px;margin:0 0 10px}
+p{margin:5px 0 9px}.job{margin:12px 0}.jobhead{display:flex;justify-content:space-between;gap:16px;font-weight:700}.date{color:var(--muted);font-size:13px;white-space:nowrap}
+ul{margin:6px 0 10px;padding-left:19px}li{margin:3px 0}.skills{display:grid;grid-template-columns:150px 1fr;gap:6px 12px;font-size:13.5px}.skills b{color:#233f5d}
+.project{margin:12px 0}.project strong{display:block}.small{font-size:13px;color:var(--muted)}
+@media(max-width:650px){main{padding:28px 22px;margin:0 10px 20px}.jobhead{display:block}.date{display:block}.skills{grid-template-columns:1fr;gap:1px}.toolbar{padding:0 10px}}
+@media print{body{background:white}.toolbar{display:none}main{box-shadow:none;margin:0;max-width:none;padding:15mm 16mm}a{color:inherit;text-decoration:none}section{break-inside:avoid}}
+</style></head><body>
+<div class="toolbar"><a class="btn" href="index.html">← Portfolio</a><button onclick="window.print()">Print / Save as PDF</button></div>
+<main>
+<header><h1>KAVALI YASHWANTH ROYAL</h1><p class="role">Data Engineer I / Associate Data Engineer | AWS Data Platforms &amp; Dimensional Modeling</p>
+<p class="contact">Bangalore, Karnataka · yashwanthroyal9133@gmail.com · <a href="https://www.linkedin.com/in/kavali-yashwanth-royal-226378259">LinkedIn</a> · <a href="https://github.com/Yashu24-coder">GitHub</a> · <a href="https://yashu24-coder.github.io/">Portfolio</a></p></header>
+<section><h2>Professional Summary</h2><p>AWS and Databricks Certified Data Engineer with approximately one year of hands-on internship experience building idempotent batch, streaming, and AI-ready ETL/ELT pipelines in Python, SQL, and PySpark. Skilled in dimensional modeling (star schemas, SCD), LLM/RAG data preparation (chunking, embeddings, vector indexing), automated data-quality validation (pytest, dbt tests), and reproducible cloud lakehouse architecture on AWS (S3, Glue, Athena, Bedrock, IAM) provisioned via Terraform.</p></section>
+<section><h2>Technical Skills</h2><div class="skills">
+<b>Languages &amp; Big Data</b><span>Python, SQL (Window Functions, CTEs, Query Tuning), PySpark, Shell Scripting, Apache Spark, Spark Structured Streaming, Apache Kafka, Parquet</span>
+<b>Cloud &amp; Warehousing</b><span>Amazon S3, AWS Glue, Glue Data Catalog, Amazon Athena, Amazon Redshift, Snowflake, AWS IAM, MySQL</span>
+<b>AI &amp; Data Engineering</b><span>Amazon Bedrock, LangChain, RAG Data Pipelines, Vector Embeddings, Apache Airflow, Idempotent ETL/ELT, dbt Core, Dimensional Modeling (Star Schema, SCD)</span>
+<b>Quality &amp; DevOps</b><span>Data Validation, Schema Enforcement, pytest, Terraform, Git, GitHub, GitHub Actions, Linux</span>
+</div></section>
+<section><h2>Experience</h2>
+<div class="job"><div class="jobhead"><span>Data Engineering Intern — SaiKet Systems (Cloud &amp; Data Analytics Internship)</span><span class="date">Jun 2026 – Present</span></div><ul><li>Engineered idempotent Python and SQL ETL pipelines to ingest, transform, and load structured and unstructured datasets into partitioned cloud warehouse tables (Amazon Redshift, Snowflake) and AI-ready document stores.</li><li>Orchestrated recurring ingestion workflows with Apache Airflow, Python, and Shell scripts, reducing manual processing effort by 60% while enforcing schema, null, embedding-readiness, and rerun/backfill validation.</li></ul></div>
+<div class="job"><div class="jobhead"><span>Cloud Computing Intern — Internshala (Virtual Internship Program)</span><span class="date">Jan 2026 – Jun 2026</span></div><ul><li>Built fault-tolerant Python and SQL ETL pipelines loading daily CSV and REST API sales data into MySQL (~200K records/run) and automated ingestion to reduce manual effort from 10 to 4 hours/week (60% reduction).</li><li>Implemented null, duplicate, and schema validation checks that intercepted approximately 150 malformed records/week before downstream reporting tables.</li></ul></div>
+</section>
+<section><h2>Key Projects</h2>
+<div class="project"><strong>Retail Data Platform — Batch ELT &amp; AI Analytics on AWS | Jun 2026 – Present</strong><p class="small">Python, PySpark, SQL, AWS S3, AWS Glue, Amazon Athena, Amazon Redshift, Snowflake, Amazon Bedrock, Apache Airflow, Terraform, pytest</p><ul><li>Architected an idempotent batch ELT pipeline orchestrated with Apache Airflow, transforming raw e-commerce exports into a partitioned star schema in Parquet, Amazon Redshift, and Snowflake, alongside chunked text embeddings for Amazon Bedrock RAG querying.</li><li>Built 12 automated data-quality gates and pytest unit tests to enforce schema contracts, quarantine invalid records, and provisioned S3, Glue Data Catalog, Glue ETL jobs, and Athena via Terraform.</li></ul></div>
+<div class="project"><strong>Real-Time Streaming Orders Pipeline | Jan 2026 – Jun 2026</strong><p class="small">Python, Apache Kafka, Spark Structured Streaming, Parquet, pytest</p><ul><li>Built a fault-tolerant order-event streaming pipeline using Apache Kafka and Spark Structured Streaming with 5-minute tumbling windows.</li><li>Configured event-time watermarking and a dead-letter queue (DLQ) to isolate late and malformed events, validating replay-safe checkpointing across 41,236 events and 83 micro-batches.</li></ul></div>
+</section>
+<section><h2>Education</h2><p><b>B.Tech in Computer Science</b> — Sri Venkateswara College of Engineering and Technology, Chittoor, AP (2022–2025) · CGPA: 8.31/10</p><p><b>Diploma in Biomedical Engineering</b> — Sri Venkateswara Government Polytechnic, Tirupati, AP (2018–2022) · 82.82%</p></section>
+<section><h2>Certifications</h2><ul><li>AWS Certified Data Engineer – Associate</li><li>Databricks Certified Data Engineer Associate</li><li>Data Engineering Fundamentals</li><li>Certified Kubernetes Associate</li><li>Apache Airflow Fundamentals</li></ul></section>
+<p class="small">This web résumé is a formatted transcription of the résumé supplied for this portfolio update. Use Print / Save as PDF to export this page.</p>
+</main></body></html>
