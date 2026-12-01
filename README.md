@@ -32,3 +32,11 @@ The repository is configured as a GitHub Pages user site. Updates pushed to the 
 - LinkedIn: https://www.linkedin.com/in/kavali-yashwanth-royal-226378259
 - GitHub: https://github.com/Yashu24-coder
 - Email: yashwanthroyal9133@gmail.com
+
+
+## Resume and portfolio visuals
+
+- [View web résumé](https://yashu24-coder.github.io/resume.html) — formatted from the résumé supplied for the portfolio update; use Print / Save as PDF to export it.
+- Architecture diagrams: `assets/aws-retail-architecture.svg`, `assets/streaming-architecture.svg`, and `assets/dbt-analytics-architecture.svg`.
+- `assets/project-evidence.svg` summarizes README-documented sample metrics. These are not production monitoring screenshots or independently verified business KPIs.
+- The website includes an animated, illustrative pipeline walkthrough. A recorded MP4 has been prepared separately and still needs to be uploaded to this repository before it can be embedded as a hosted video.
