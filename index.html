@@ -584,6 +584,14 @@
     section { padding: 58px 0; }
     .hero { padding: 60px 0 52px; }
   }
+
+  .demo-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}
+  .demo-step{padding:16px 12px;border:1px solid var(--border);border-radius:10px;background:var(--surface-2);animation:demoPulse 8s ease-in-out infinite;opacity:.62}
+  .demo-step:nth-child(2){animation-delay:2s}.demo-step:nth-child(3){animation-delay:4s}.demo-step:nth-child(4){animation-delay:6s}
+  .demo-step b{display:block;font-family:var(--font-mono);font-size:12px;color:var(--gold);margin-bottom:6px}
+  .demo-step span{font-size:13px;color:var(--text-dim)}
+  @keyframes demoPulse{0%,18%,100%{opacity:.62;transform:translateY(0);border-color:var(--border)}8%{opacity:1;transform:translateY(-4px);border-color:var(--gold)}}
+  @media(max-width:700px){.demo-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -593,6 +601,8 @@
     <a class="topnav__mark" href="#top">Kavali Yashwanth Royal</a>
     <div class="topnav__links">
       <a href="#work">Work</a>
+      <a href="#evidence">Evidence</a>
+      <a href="resume.html">Resume</a>
       <a href="#stack">Stack</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
@@ -619,8 +629,8 @@
         LinkedIn
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
       </a>
-      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">
-        Résumé (PDF)
+      <a class="btn" href="resume.html">
+        View résumé
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11M7 12l5 5 5-5M5 20h14"/></svg>
       </a>
       <a class="btn" href="mailto:yashwanthroyal9133@gmail.com">
@@ -790,6 +800,21 @@
   </div>
 </section>
 
+<section id="evidence">
+  <div class="wrap">
+    <p class="label">Architecture &amp; evidence</p>
+    <h2>How the projects fit together</h2>
+    <p class="lede">Architecture diagrams and a sample evidence snapshot created from the project documentation. These are portfolio visuals, not screenshots from a live production environment.</p>
+    <div class="project-grid">
+      <article class="project"><div class="project__media"><img src="assets/aws-retail-architecture.svg" alt="Reference architecture for AWS retail batch ELT from raw source exports through S3, Glue, gold tables, Athena and Redshift" loading="lazy"></div><div class="project__body"><p class="project__kicker">Batch ELT</p><h3>AWS retail platform</h3><p>S3 bronze, Glue PySpark transformations, quality gates and analytics serving.</p><a class="project__link" href="https://github.com/Yashu24-coder/aws-retail-data-platform">Explore source ↗</a></div></article>
+      <article class="project"><div class="project__media"><img src="assets/streaming-architecture.svg" alt="Reference architecture for Kafka events processed by Spark Structured Streaming and routed to Parquet or a dead-letter queue" loading="lazy"></div><div class="project__body"><p class="project__kicker">Real-time streaming</p><h3>Streaming orders</h3><p>Kafka ingestion, Spark event-time processing, deduplication, checkpoints and DLQ handling.</p><a class="project__link" href="https://github.com/Yashu24-coder/streaming-orders-pipeline">Explore source ↗</a></div></article>
+      <article class="project"><div class="project__media"><img src="assets/dbt-analytics-architecture.svg" alt="dbt analytics model layers from raw inputs to staging, intermediate transformations and business marts" loading="lazy"></div><div class="project__body"><p class="project__kicker">Analytics engineering</p><h3>SaaS revenue analytics</h3><p>dbt staging, intermediate and mart layers for revenue and retention metrics.</p><a class="project__link" href="https://github.com/Yashu24-coder/dbt-saas-analytics">Explore source ↗</a></div></article>
+    </div>
+    <div class="project" style="margin-top:22px"><div class="project__media"><img src="assets/project-evidence.svg" alt="Sample evidence dashboard summarizing README-documented project metrics and test suite counts" loading="lazy"></div><div class="project__body"><p class="project__kicker">Sample project evidence</p><h3>Documented sample-run metrics</h3><p>Figures are taken from project documentation and sample data. They are not independently verified production KPIs or live monitoring results.</p><div class="meta"><a href="https://github.com/Yashu24-coder/aws-retail-data-platform">AWS project</a><span class="sep">·</span><a href="https://github.com/Yashu24-coder/streaming-orders-pipeline">Streaming project</a><span class="sep">·</span><a href="https://github.com/Yashu24-coder/dbt-saas-analytics">dbt project</a></div></div></div>
+    <div class="project" style="margin-top:22px"><div class="project__body"><p class="project__kicker">Short project walkthrough</p><h3>From raw events to trusted analytics</h3><p>This animated walkthrough is an illustrative portfolio preview. It does not claim to be a screen recording of a live AWS account or production deployment.</p><div class="demo-steps"><div class="demo-step"><b>01 · Ingest</b><span>CSV / API / Kafka events</span></div><div class="demo-step"><b>02 · Transform</b><span>Python · PySpark · dbt</span></div><div class="demo-step"><b>03 · Validate</b><span>Schema · quality · tests</span></div><div class="demo-step"><b>04 · Serve</b><span>Parquet · Athena · marts</span></div></div></div></div>
+  </div>
+</section>
+
 <section id="stack">
   <div class="wrap">
     <p class="label">Stack</p>
@@ -881,7 +906,7 @@
         All repositories
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
       </a>
-      <a class="btn" href="https://www.linkedin.com/in/yashwanth-royal-kavali-226378259" target="_blank" rel="noopener">
+      <a class="btn" href="https://www.linkedin.com/in/kavali-yashwanth-royal-226378259" target="_blank" rel="noopener">
         LinkedIn
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
       </a>
